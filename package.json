@@ -1,0 +1,9 @@
+{
+  "name": "ai-character-world",
+  "version": "1.0.0",
+  "description": "Чат с вымышленными AI-персонажами (Anime / Realistic). Без внешних зависимостей.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "check": "node --check server.js && node --check public/app.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
